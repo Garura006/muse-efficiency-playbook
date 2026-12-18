@@ -1,3 +1,5 @@
+![Muse Efficiency Playbook](assets/cover.png)
+
 # Muse Efficiency Playbook
 
 让 Muse 从聊天工具变成能自己学习、自己干活的 Agent——但不乱装东西。
