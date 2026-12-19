@@ -19,6 +19,7 @@
 - [docs/x-research-2026-12-18.md](docs/x-research-2026-12-18.md) — X 上 12 条「提升 Muse 效率」帖子的研究笔记：共识方法与夸大说法
 - [docs/skills-inventory.md](docs/skills-inventory.md) — 已装 9 个自定义技能清单与调用场景
 - [docs/audit-11-projects.md](docs/audit-11-projects.md) — 锦鲤同学帖子 11 个 GitHub 项目的核查结论（装 3 弃 8）
+- [docs/ai-account-scripts.md](docs/ai-account-scripts.md) — 抖音 AI 号 7 天脚本，每晚 19:30 发布，含口播、封面、标题、话题与核查依据
 
 ## 时间线
 
